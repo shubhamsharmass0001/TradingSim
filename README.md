@@ -82,7 +82,7 @@ graph TD
 
 1. **Clone or download the repository:**
 ```bash
-git clone https://github.com/vijayshreepathak/trade-simulator.git
+git clone https://github.com/shubhamsharmass0001/trade-simulator.git
 cd trade-simulator
 ```
 
