@@ -66,11 +66,6 @@ graph TD
     E -.-> C
 ```
 
-## 🖼 Screenshot
-
-![Trade Simulator Screenshot](docs/screenshot.png)
-
-
 
 ## 🛠 Installation
 
